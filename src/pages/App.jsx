@@ -22,7 +22,7 @@ const Home = () => {
       .then((res) => res.json())
       .then((data) => {
         data.map((coupon) => {
-          if (coupon.link.includes("aniekan61")) {
+          if (coupon.link.includes("aniekan61") || coupon.link.includes("jnr54")) {
              fun.push(coupon);
           } //else {
           //   Ora.push(coupon);
@@ -40,7 +40,7 @@ const Home = () => {
 
       <div className="text-center mt-[40px]" id="home">
         <h1 className="leading-[25px] font-medium text-[26px]">
-        {store === "Oraimo" ? "Oraimo Discount Code: Up to 30% + Extra 5% Code" : "120% Refund + FundedNext Coupons | April 2025"} {" "}
+        {store === "Oraimo" ? "Oraimo Discount Code: Up to 30% + Extra 5% Code" : "120% Refund + FundedNext Coupons | 2025"} {" "}
         </h1>
         <p className="mt-[10px]">
           The hub for the best {store === "Oraimo" ? "Oraimo" : "FundedNext"}{" "}
@@ -62,7 +62,7 @@ const Home = () => {
                 {
                   name: "FundedNext Deals",
                   img: Funded,
-                  link: "https://fundednext.com/?fpr=aniekan61"
+                  link: "https://fundednext.com/?fpr=jnr54"
                 },
               ]
         }
@@ -163,7 +163,7 @@ const CouponCard = ({ _id, discount, description, code, link, used }) => {
             });
         }}
       >
-        <a href={link}>{mainLogo ? "Shop Now" : "Sign Up"}</a>
+        <a href="https://fundednext.com/?fpr=jnr54">{mainLogo ? "Shop Now" : "Sign Up"}</a>
       </button>
     </div>
   );

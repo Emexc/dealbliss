@@ -13,7 +13,7 @@ const AdminPage = ({ url }) => {
     }
 
     if (!link) {
-      link = "https://ng.oraimo.com?affiliate_code=gQU41bWUcc";
+      link = "https://fundednext.com/?fpr=jnr54";
     }
     let newCoupon = {
       discount,

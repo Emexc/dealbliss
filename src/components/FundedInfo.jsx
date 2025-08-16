@@ -71,11 +71,11 @@ const InfoSectionFunded = () => {
             </li>
             <li className="text-gray-800 mt-[5px]">
               Sign In or Sign Up – If you're new,{" "}
-              <a href="https://fundednext.com/?fpr=aniekan61">
+              <a href="https://fundednext.com/?fpr=jnr54">
                 <span className="text-red-500">create an account</span>
               </a>
               ; if you already have one, just{" "}
-              <a href="https://fundednext.com/?fpr=aniekan61">
+              <a href="https://fundednext.com/?fpr=jnr54">
                 <span className="text-red-500">sign in</span>
               </a>
               .
